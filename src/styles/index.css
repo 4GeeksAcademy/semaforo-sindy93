@@ -1,11 +1,66 @@
-/* 
+body {
+  margin: 0;
+  padding: 0;
+  background-image: 
+    linear-gradient(rgba(245, 245, 245, 0.185), rgba(0, 0, 0, 0.4)),  
+    url("https://cdn.pixabay.com/photo/2018/10/06/07/27/detroit-3727417_1280.jpg");
+  background-size: cover;         
+  background-position: center;   
+  background-repeat: no-repeat;  
+  background-attachment: fixed;   
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.text-center {
+  min-height: 100vh;
+  display: flex;             
+  flex-direction: column;    
+  align-items: center;        
+  justify-content: start;   
+}
 
-*/
+/* Cable superior */
+.cable {
+  width: 12px;
+  height: 150px;
+  background: #1b1b1b;
+  margin: 0 auto -5px;
+}
+
+/* Caja del semáforo */
+.trafficLight {
+  width: 180px;
+  height: 400px;
+  background-color: #000;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* Lentes */
+.light {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #222;        
+  transition: all .15s ease;
+  cursor: pointer;
+}
+
+/* Colores base  */ 
+.red    { background: #e60606; }
+.yellow { background: #fcd913; }
+.green  { background: #0bc24e; }
+
+/* Encendidas */
+.on{
+ 
+  -webkit-box-shadow: 0 0 40px 27px rgba(255,240,150,0.95), 0 0 120px 60px rgba(255,240,150,0.35);
+  -moz-box-shadow:    0 0 40px 27px rgba(255,240,150,0.95), 0 0 120px 60px rgba(255,240,150,0.35);
+  box-shadow:         0 0 40px 27px rgba(255,240,150,0.95), 0 0 120px 60px rgba(255,240,150,0.35);
+}
